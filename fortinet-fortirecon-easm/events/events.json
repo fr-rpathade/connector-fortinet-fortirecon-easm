@@ -8,7 +8,7 @@
     ],
     "connector_name": "fortinet-fortirecon-easm",
     "connector_label": "EASM",
-    "connector_version": "1.2.2",
+    "connector_version": "1.3.0",
     "connector_action": null,
     "connector_action_inputs": {},
     "connector_icon": null,
@@ -51,6 +51,51 @@
         "nvd_severity": "high",
         "recon_severity": "",
         "issue_name_identifier": "ip_blacklist"
+      }
+    ],
+    "schedule": null,
+    "batch_preference": 0,
+    "start_time": null,
+    "tag": null,
+    "installed_by": "SOLUTION_PACK",
+    "default": true,
+    "createUser": null,
+    "modifyUser": null
+  },
+  {
+    "event_id": "FR.EASM.LC.Create",
+    "name": "EASM New Leaked Credential",
+    "description": "New Leaked Credential in FortiRecon EASM.",
+    "type": [
+      "PUSH"
+    ],
+    "connector_name": "fortinet-fortirecon-easm",
+    "connector_label": "EASM",
+    "connector_version": "1.3.0",
+    "connector_action": null,
+    "connector_action_inputs": {},
+    "connector_icon": null,
+    "connector_mapping": {},
+    "trigger_condition": {
+      "logic": "AND",
+      "filters": []
+    },
+    "poll": null,
+    "sample_data": [
+      {
+        "added_ts": "2016-08-31",
+        "breach_has_password": true,
+        "breach_id": 229,
+        "breach_name": "Dropbox",
+        "breach_ts": "2012-07-01",
+        "created_ts": "2024-11-27T16:35:36.471891",
+        "display_passwords": [
+          "P@*******d"
+        ],
+        "domain": "fskkdd.dummy.co",
+        "email": "adam.dummy@fskkdd.dummy.co",
+        "has_password": true,
+        "status": "ACTIVE"
       }
     ],
     "schedule": null,
